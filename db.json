@@ -1,0 +1,92 @@
+{
+  "events": [
+    {
+      "id": 5928101,
+      "category": "animal welfare",
+      "title": "Cat Adoption Day",
+      "description": "Find your new feline friend at this event.",
+      "location": "Meow Town",
+      "date": "January 28, 2022",
+      "time": "12:00",
+      "petsAllowed": true,
+      "organizer": "Kat Laydee"
+    },
+    {
+      "id": 4582797,
+      "category": "food",
+      "title": "Community Gardening",
+      "description": "Join us as we tend to the community edible plants.",
+      "location": "Flora City",
+      "date": "March 14, 2022",
+      "time": "10:00",
+      "petsAllowed": true,
+      "organizer": "Fern Pollin"
+    },
+    {
+      "id": 8419988,
+      "category": "sustainability",
+      "title": "Beach Cleanup",
+      "description": "Help pick up trash along the shore.",
+      "location": "Playa Del Carmen",
+      "date": "July 22, 2022",
+      "time": "11:00",
+      "petsAllowed": false,
+      "organizer": "Carey Wales"
+    },
+    {
+      "id": 1234567,
+      "category": "education",
+      "title": "Coding Workshop",
+      "description": "Learn the basics of web development in this hands-on workshop.",
+      "location": "Tech Hub",
+      "date": "April 15, 2022",
+      "time": "14:00",
+      "petsAllowed": false,
+      "organizer": "Dev Ninjas"
+    },
+    {
+      "id": 2345678,
+      "category": "health",
+      "title": "Yoga in the Park",
+      "description": "Relax and rejuvenate with a morning yoga session.",
+      "location": "Central Park",
+      "date": "May 10, 2022",
+      "time": "08:30",
+      "petsAllowed": true,
+      "organizer": "Wellness Warriors"
+    },
+    {
+      "id": 3456789,
+      "category": "music",
+      "title": "Jazz Festival",
+      "description": "Enjoy live jazz performances from local artists.",
+      "location": "Downtown Square",
+      "date": "June 25, 2022",
+      "time": "19:00",
+      "petsAllowed": true,
+      "organizer": "Music Lovers Association"
+    },
+    {
+      "id": 4567890,
+      "category": "sports",
+      "title": "Charity Run",
+      "description": "Run for a cause and support local charities.",
+      "location": "Riverside Park",
+      "date": "August 7, 2022",
+      "time": "07:00",
+      "petsAllowed": false,
+      "organizer": "Fitness Foundation"
+    },
+    {
+      "id": 5678901,
+      "category": "art",
+      "title": "Art Exhibition",
+      "description": "Showcase of works from emerging local artists.",
+      "location": "City Gallery",
+      "date": "September 12, 2022",
+      "time": "11:00",
+      "petsAllowed": true,
+      "organizer": "Creative Collective"
+    }
+  ]
+}
